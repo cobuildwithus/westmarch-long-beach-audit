@@ -1,0 +1,12 @@
+{
+  "slug": "long-beach-audit",
+  "nodeId": "long-beach-audit",
+  "title": "Long Beach spending audit",
+  "shortLabel": "Long Beach audit",
+  "question": "Where does Long Beach's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-long-beach-audit",
+  "benchmarkToolsSha": null
+}
